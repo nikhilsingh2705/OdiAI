@@ -1,0 +1,38 @@
+
+# Dataset access and downloading
+requests
+fsspec
+aiohttp
+
+# Parquet and Arrow processing
+pyarrow
+fastparquet
+
+# Data processing
+pandas
+numpy
+
+# Memory monitoring
+psutil
+
+# Progress tracking
+tqdm
+
+# Machine learning
+scikit-learn
+xgboost
+
+# Optimisation
+pulp
+
+# Visualisation
+matplotlib
+seaborn
+plotly
+
+# Environment variables
+python-dotenv
+
+# Backend (for later development)
+fastapi
+uvicorn
